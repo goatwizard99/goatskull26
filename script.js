@@ -10,7 +10,7 @@ const works = [
   {"title":"Primitive War Beast","src":"images/PrimitiveWarBeast-insta.png"},
   {"title":"Sacred Cytoplast","src":"images/SacredCytoplast-insta.png"},
   {"title":"Vampire Skull 1","src":"images/VampireSkull1-insta.png"},
-  {"title":"Vampiric Majesty","src":"images/VampiricMajesty.jpg"},
+  {"title":"Vampiric Majesty","src":"images/VampiricMajesty.png"},
   {"title":"Wormicron","src":"images/WormicronSquared.png"}
 ];
 
